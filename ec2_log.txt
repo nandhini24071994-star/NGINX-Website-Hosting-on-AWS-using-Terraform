@@ -1,0 +1,2 @@
+EC2 instance i-0804a3a594488dc11 created in Oregon
+EC2 instance i-0804a3a594488dc11 is being destroyed
